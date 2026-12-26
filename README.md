@@ -23,6 +23,35 @@ flowchart TD
 
 The random split includes samples from the same cities on both sides. Grouping by city better represents transfer to new locations. The spread is the standard deviation across folds. Random Forest achieved an R-squared of 0.658 on the random split. Training writes the comparison tables to `outputs/ml_results/model_comparison_random.csv` and `outputs/ml_results/groupkfold_summary.csv`.
 
+## QGIS map gallery
+
+These four layouts from `urban_heat_final.qgz` show the same 30 cities. Each marker represents a city average. QGIS groups the values into five classes using Jenks natural breaks.
+
+### Land surface temperature
+
+![Mean land surface temperature in degrees Celsius across 30 cities](docs/qgis/LST_World.png)
+
+### Prediction bias
+
+Subtracting observed temperature from predicted temperature shows where the model runs warm or cool. Moscow has the largest positive bias, while Riyadh is underestimated.
+
+![City prediction bias in degrees Celsius, with Moscow in the highest class](docs/qgis/Prediction_Error.png)
+
+<details>
+<summary>Vegetation and surface reflectance maps</summary>
+
+**Vegetation cover** · Higher NDVI values appear in darker green.
+
+![Mean normalized difference vegetation index by city](docs/qgis/NDVI.png)
+
+**Surface reflectance** · Higher albedo indicates that a surface reflects a larger fraction of incoming sunlight.
+
+![Mean albedo across the same 30 cities](docs/qgis/Albedo.png)
+
+</details>
+
+City data from [Md Moniruzzaman](https://doi.org/10.5281/zenodo.19450931) ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)), cleaned, aggregated, modeled and styled for these maps. Country outlines from [Natural Earth](https://www.naturalearthdata.com/).
+
 ## Data and methods
 
 The local archive yielded 85,575 observations and 85,573 modeling rows after cleaning. Seven predictors describe vegetation, built surfaces, water, albedo, elevation, population and built area. The pipeline compares a mean baseline, linear regression, Random Forest and XGBoost with seed 42. SHAP describes model associations and cannot establish the effect of a proposed intervention.
