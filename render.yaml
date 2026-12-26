@@ -1,0 +1,11 @@
+services:
+  - type: web
+    name: urban-heat-ai
+    runtime: node
+    plan: free
+    branch: render-demo
+    rootDir: demo
+    buildCommand: node --check app.js && node --check server.mjs
+    startCommand: node server.mjs
+    healthCheckPath: /healthz
+    autoDeployTrigger: off

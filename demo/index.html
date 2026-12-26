@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Urban Heat AI · City atlas</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f2f5f4;color:#17343b;font:16px/1.55 system-ui}header{background:#12363d;color:white;padding:28px 5%}main,header div{max-width:1180px;margin:auto}main{padding:22px 3%}h1,h2,p{margin:0 0 10px}h1{font-size:clamp(32px,5vw,52px);letter-spacing:-2px}h2{font-size:21px}small,label,footer{font-size:14px}header small{color:#8fe6cf;letter-spacing:2px}header p{color:#def2ed}
+section{border:1px solid #d8e4df;background:white;border-radius:16px;padding:20px;margin-bottom:16px;min-width:0}
+.grid{display:grid;grid-template-columns:2fr 1fr;gap:16px}.half{grid-template-columns:1fr 1fr}
+.row{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px}
+select,button{font:inherit;border:1px solid #b8ceca;background:white;padding:7px;border-radius:8px;color:inherit;max-width:100%;cursor:pointer}button:hover{background:#dcf5ef}
+svg{display:block;width:100%;background:#edf6f8;border-radius:10px;margin:16px 0;touch-action:none;cursor:grab}
+circle{cursor:pointer;stroke:white;stroke-width:.55}circle:hover,circle.selected{stroke:#092e36;stroke-width:1.2}
+#legend{display:flex;align-items:center;gap:10px;font-size:13px}#ramp{height:10px;flex:1;border-radius:10px}
+strong{display:block;font-size:34px;letter-spacing:-1px}article{padding:10px 0;border-bottom:1px solid #e3ebe8}table{width:100%;font-variant-numeric:tabular-nums;border-collapse:collapse}td,th{text-align:right;padding:9px 3px;border-bottom:1px solid #edf1ef}td:first-child,th:first-child{text-align:left}
+.bar{display:grid;grid-template-columns:110px 1fr 44px;align-items:center;gap:8px;font-size:14px;margin:10px 0}.bar i{background:#147c72;height:12px;border-radius:3px}a{color:#08685d}footer{padding:12px 0 35px}#tip{position:fixed;pointer-events:none;background:#12363d;color:white;padding:6px 10px;border-radius:6px;font-size:14px}
+@media(max-width:820px){.grid{display:block}section{padding:14px}table{font-size:13px}main{padding:12px 3%}}
+</style>
+<header><div><small>PORTFOLIO DEMO &nbsp; / &nbsp; 30 CITIES</small><h1>Urban Heat AI</h1><p>Explore land surface temperatures and see how well models transfer to unseen cities.</p>85,573 observations · Saved results · No live predictions or QGIS connection</div></header>
+<main>
+<div class="grid"><section><div class="row"><h2>City atlas</h2><select id="metric" aria-label="Map variable"></select></div>
+<svg id="map" viewBox="0 0 360 180" aria-label="World map of city averages"><path id="land" fill="#d2e1db" stroke="white" stroke-width=".25"/></svg>
+<div id="legend"><span id="low"></span><div id="ramp"></div><span id="high"></span></div>
+<div class="row" style="margin-top:16px"><small>Select a point or drag to pan.</small><div><button id="minus" aria-label="Zoom out">−</button> <button id="plus" aria-label="Zoom in">+</button> <button id="reset">Reset</button></div></div></section>
+<section><div class="row"><h2>City comparison</h2></div><div class="row"><select id="first" aria-label="First city"></select><select id="second" aria-label="Second city"></select></div><div id="compare" aria-live="polite"></div><small>Predictions are XGBoost averages from folds that excluded each city. Bias = predicted − observed.</small></section></div>
+<div class="grid half"><section><h2>Model error · RMSE (°C)</h2><table><thead><tr><th>Model</th><th>Random</th><th>City folds</th></tr></thead><tbody id="models"></tbody></table><p>Random Forest leads on the random split. XGBoost has the lowest mean error when entire cities are held out.</p><small>Lower is better. City folds show mean ± standard deviation across five folds. London is a data-quality outlier.</small></section>
+<section><h2>What influenced predictions?</h2><small>Mean absolute SHAP contribution (°C)</small><div id="features"></div><small>Random-split XGBoost · 3,000 sampled rows. Contributions describe model behavior and do not establish causation.</small></section></div>
+<footer>City points represent aggregates. The source rows lack coordinates. Surface temperature differs from air temperature.<br>
+Thejashree B · <a href="https://github.com/Thejashree0308/urban-heat-ai">Full project</a> · <a href="https://zenodo.org/records/19450931">Source study by Md Moniruzzaman</a> · <a href="https://www.naturalearthdata.com/">Natural Earth geography</a></footer></main>
+<div hidden id="tip"></div><script src="/app.js"></script></html>
