@@ -40,5 +40,5 @@ _NAVIGATION = [
 ]
 
 navigation = st.navigation(_NAVIGATION, position="sidebar")
-st.sidebar.markdown("[Dataset by Md Moniruzzaman](https://doi.org/10.5281/zenodo.19450931) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) · Cleaned and modeled for this app.")
+st.sidebar.caption("[Data credits](https://github.com/Thejashree0308/urban-heat-ai/blob/streamlit-cloud/README.md#attribution-and-changes)")
 navigation.run()
