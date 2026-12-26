@@ -236,7 +236,7 @@ def main() -> None:
         "Spatial diagnostics" in gis_text and not gis.caption, "GIS Explorer: spatial results without captions",
     )
     check(
-        (ROOT / "qgis/projects/urban_heat_final.qgz").is_file(), "GIS Explorer: final project exists",
+        len(__import__("json").loads((ROOT / "dashboard/layout_points.json").read_bytes())) == 12, "GIS Explorer: 12 saved project layers",
     )
     selectors = {widget.label: widget.options for widget in gis.selectbox}
     check(len(selectors.get("Published layout", [])) == 12, "GIS Explorer: 12 published maps")

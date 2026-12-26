@@ -1,0 +1,31 @@
+City,ne_name,country,iso3,latitude,longitude,population,match_candidates
+Bangkok,Bangkok,Thailand,THA,13.751945,100.514699,6704000.0,1
+Berlin,Berlin,Germany,DEU,52.523765,13.399603,3406000.0,1
+Buenos Aires,Buenos Aires,Argentina,ARG,-34.600556,-58.399477,12795000.0,1
+Cairo,Cairo,Egypt,EGY,30.051906,31.248022,11893000.0,1
+Chicago,Chicago,United States of America,USA,41.831937,-87.752001,8990000.0,1
+Delhi,Delhi,India,IND,28.671939,77.228058,15926000.0,1
+Dhaka,Dhaka,Bangladesh,BGD,23.725006,90.406634,12797394.0,1
+Dubai,Dubai,United Arab Emirates,ARE,25.231942,55.278029,1379000.0,1
+Istanbul,Istanbul,Turkey,TUR,41.106942,29.008056,10061000.0,1
+Jakarta,Jakarta,Indonesia,IDN,-6.172472,106.827492,9125000.0,1
+Johannesburg,Johannesburg,South Africa,ZAF,-26.168099,28.028064,3435000.0,1
+Lagos,Lagos,Nigeria,NGA,6.445208,3.389585,9466000.0,1
+London,London,United Kingdom,GBR,51.501941,-0.118668,8567000.0,1
+Los Angeles,Los Angeles,United States of America,USA,33.991924,-118.181926,12500000.0,1
+Madrid,Madrid,Spain,ESP,40.401972,-3.685298,5567000.0,1
+Manila,Manila,Philippines,PHL,14.606105,120.980271,11100000.0,1
+Mexico City,Mexico City,Mexico,MEX,19.444388,-99.132934,19028000.0,1
+Moscow,Moscow,Russia,RUS,55.75411,37.613577,10452000.0,1
+Mumbai,Mumbai,India,IND,19.018936,72.855043,18978000.0,1
+Nairobi,Nairobi,Kenya,KEN,-1.281401,36.814711,3010000.0,1
+New York,New York,United States of America,USA,40.751925,-73.981963,19040000.0,1
+Paris,Paris,France,FRA,48.868639,2.33139,9904000.0,1
+Rio de Janeiro,Rio de Janeiro,Brazil,BRA,-22.923077,-43.226967,11748000.0,1
+Riyadh,Riyadh,Saudi Arabia,SAU,24.642779,46.770796,4465000.0,1
+Sao Paulo,São Paulo,Brazil,BRA,-23.556734,-46.626966,18845000.0,1
+Seoul,Seoul,South Korea,KOR,37.568295,126.997785,9796000.0,1
+Shanghai,Shanghai,China,CHN,31.218398,121.434559,14987000.0,1
+Sydney,Sydney,Australia,AUS,-33.918065,151.183234,4630000.0,1
+Tokyo,Tokyo,Japan,JPN,35.686963,139.749462,35676000.0,1
+Toronto,Toronto,Canada,CAN,43.701926,-79.421967,5213000.0,1

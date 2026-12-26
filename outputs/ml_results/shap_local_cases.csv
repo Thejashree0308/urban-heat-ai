@@ -1,0 +1,5 @@
+case,city,observed_lst_c,predicted_lst_c,error_c,base_value_c,top_positive_feature,top_positive_shap,top_negative_feature,top_negative_shap
+Hottest observed,Jakarta,71.83243076000002,38.581,-33.251,34.997,NDBI,3.881,DEM,-1.934
+Coldest observed,Berlin,-15.42620181999996,-3.383,12.044,34.997,Pop_Density,0.402,Albedo,-12.938
+Largest absolute error,London,4.220577140000046,49.79,45.57,34.997,NDBI,4.206,DEM,-0.593
+Typical prediction,Mexico City,35.854352240000026,35.642,-0.213,34.997,Albedo,1.135,DEM,-2.041

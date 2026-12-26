@@ -16,6 +16,10 @@ from __future__ import annotations
 import sys
 from pathlib import Path
 
+import os
+for key in ("OMP_NUM_THREADS", "OPENBLAS_NUM_THREADS", "MKL_NUM_THREADS", "NUMBA_NUM_THREADS"):
+    os.environ[key] = "1"
+
 import streamlit as st
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -36,4 +40,5 @@ _NAVIGATION = [
 ]
 
 navigation = st.navigation(_NAVIGATION, position="sidebar")
+st.sidebar.markdown("[Dataset by Md Moniruzzaman](https://doi.org/10.5281/zenodo.19450931) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) · Cleaned and modeled for this app.")
 navigation.run()

@@ -1,0 +1,31 @@
+City,direct_xgboost_group_citymean_c,direct_xgboost_random_citymean_c,oof_pred_mean_c,observed_lst_mean_c,direct_minus_oof_c,use
+Bangkok,39.563305,39.517,37.32834626626778,43.71468450314608,2.2349586348552677,verification only - in-sample for 24 seen cities - NOT used for maps or error metrics
+Berlin,12.807784,14.076985,26.05980839337257,19.500917230625017,-13.2520243128672,verification only - in-sample for 24 seen cities - NOT used for maps or error metrics
+Buenos Aires,41.358715,41.22949,33.95303517902112,30.240175153045385,7.4056798783519255,verification only - in-sample for 24 seen cities - NOT used for maps or error metrics
+Cairo,42.963505,41.258915,40.74040108553569,44.93496951512001,2.2231037057240783,verification only - in-sample for 24 seen cities - NOT used for maps or error metrics
+Chicago,39.93822,33.58557,36.28456780177263,30.998541214919964,3.6536531760105717,verification only - in-sample for 24 seen cities - NOT used for maps or error metrics
+Delhi,42.362278,41.066017,34.48937036642796,41.68652444041029,7.872907618191178,verification only - in-sample for 24 seen cities - NOT used for maps or error metrics
+Dhaka,25.69617,26.169104,32.2801386564841,35.71331082597405,-6.583967849599333,verification only - in-sample for 24 seen cities - NOT used for maps or error metrics
+Dubai,46.94262,46.24511,35.60853525572733,44.44570284380922,11.334084068003136,verification only - in-sample for 24 seen cities - NOT used for maps or error metrics
+Istanbul,36.348015,36.517586,32.03982117845664,32.84636124829221,4.308193653086327,verification only - in-sample for 24 seen cities - NOT used for maps or error metrics
+Jakarta,38.035725,38.4539,36.71084267534091,34.650337570651324,1.3248819645516647,verification only - in-sample for 24 seen cities - NOT used for maps or error metrics
+Johannesburg,33.893562,34.26122,36.62038424293484,31.902939570418816,-2.7268219260403086,verification only - in-sample for 24 seen cities - NOT used for maps or error metrics
+Lagos,30.290459,30.683311,32.76294359783828,27.969104288060013,-2.4724849186390614,verification only - in-sample for 24 seen cities - NOT used for maps or error metrics
+London,16.124641,18.857475,33.81976558592355,5.017885066335133,-17.695124167466517,verification only - in-sample for 24 seen cities - NOT used for maps or error metrics
+Los Angeles,41.605316,40.318493,36.29862922557195,44.937148502870016,5.3066869365374245,verification only - in-sample for 24 seen cities - NOT used for maps or error metrics
+Madrid,45.155094,45.483658,48.05317975680033,46.000329890240025,-2.898085610071817,verification only - in-sample for 24 seen cities - NOT used for maps or error metrics
+Manila,39.691467,39.2012,31.533840943829706,28.53186439762923,8.157626341326544,verification only - in-sample for 24 seen cities - NOT used for maps or error metrics
+Mexico City,39.214203,38.64148,33.20683287938436,38.12490703679001,6.007370001475017,verification only - in-sample for 24 seen cities - NOT used for maps or error metrics
+Moscow,36.855114,29.741026,35.57215406968044,25.38625056910771,1.28295991347386,verification only - in-sample for 24 seen cities - NOT used for maps or error metrics
+Mumbai,39.299747,38.99975,31.733103814284007,35.46869590406001,7.5666436527570085,verification only - in-sample for 24 seen cities - NOT used for maps or error metrics
+Nairobi,35.364525,35.44884,32.79517720536115,36.49544918579547,2.5693476359474445,verification only - in-sample for 24 seen cities - NOT used for maps or error metrics
+New York,34.414234,36.182156,36.112355997595806,36.15126622017347,-1.6981218362188528,verification only - in-sample for 24 seen cities - NOT used for maps or error metrics
+Paris,25.245611,27.222118,33.09322615589119,36.15490028913611,-7.847614965095289,verification only - in-sample for 24 seen cities - NOT used for maps or error metrics
+Rio de Janeiro,34.415638,35.675472,31.750366467019678,25.586826409949733,2.6652715029510254,verification only - in-sample for 24 seen cities - NOT used for maps or error metrics
+Riyadh,46.2151,51.67738,45.87081440671285,52.61411940611003,0.34428492800394395,verification only - in-sample for 24 seen cities - NOT used for maps or error metrics
+Sao Paulo,43.826237,44.547413,37.243456022307726,42.91435631941316,6.58278070254579,verification only - in-sample for 24 seen cities - NOT used for maps or error metrics
+Seoul,23.642292,26.83439,33.81950051377459,35.37990605409758,-10.177208491069514,verification only - in-sample for 24 seen cities - NOT used for maps or error metrics
+Shanghai,28.314737,27.758503,32.903855827835585,31.83423837993996,-4.589118507889296,verification only - in-sample for 24 seen cities - NOT used for maps or error metrics
+Sydney,33.829937,35.659897,30.32621706414811,32.901073510393616,3.5037199170530613,verification only - in-sample for 24 seen cities - NOT used for maps or error metrics
+Tokyo,38.222992,37.44401,34.764184103012084,47.63780984636002,3.4588078403472906,verification only - in-sample for 24 seen cities - NOT used for maps or error metrics
+Toronto,38.437576,36.583958,27.68352508071905,29.354533386665416,10.754051213226262,verification only - in-sample for 24 seen cities - NOT used for maps or error metrics

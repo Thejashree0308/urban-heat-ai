@@ -1,0 +1,25 @@
+{
+  "primary_model": "xgboost_random.joblib",
+  "group_model": "xgboost_group.joblib",
+  "global_sample_rows": 3000,
+  "comparison_sample_rows": 600,
+  "seed": 42,
+  "base_value_c": 34.99702072143555,
+  "additivity_max_error_c": {
+    "xgboost": 5.340576171875e-05,
+    "random_forest": 6.297184995673888e-13,
+    "linear": 1.4210854715202004e-14
+  },
+  "xgb_rf_rank_correlation": 0.9642857142857145,
+  "top_features": [
+    "NDBI",
+    "MNDWI",
+    "DEM",
+    "Albedo"
+  ],
+  "explained_models": [
+    "xgboost",
+    "random_forest",
+    "linear"
+  ]
+}

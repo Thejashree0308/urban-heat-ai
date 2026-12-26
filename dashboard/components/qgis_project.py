@@ -52,7 +52,7 @@ def watch_project(paths, version):
         st.rerun()
 
 
-@st.cache_data(max_entries=12, show_spinner="Rendering QGIS layout…")
+@st.cache_data(max_entries=12, show_spinner="Rendering QGIS layoutâ€¦")
 def cached_layout(name, version):
     return render_layout(name)
 
@@ -98,26 +98,11 @@ def interactive_map(points):
 
 
 def project_panel(draw, selection):
-    st.subheader("QGIS project")
-    try:
-        names, paths = project_info()
-        if not names:
-            raise ValueError("No saved layouts")
-        if selection not in names:
-            st.warning("This published layout is missing from the saved QGIS project.")
-            return
-        version = revision(paths)
-        watch_project(paths, version)
-        cities_tab, layout_tab = st.tabs(["Interactive cities", "Layout"])
-        png, points = cached_layout(selection, version)
-        with layout_tab:
-            st.image(png, use_container_width=True)
-        with cities_tab:
-            if points:
-                draw(interactive_map(points))
-            else:
-                st.warning("No graduated city layer available for inspection.")
-    except (OSError, BadZipFile, KeyError, ElementTree.ParseError, StopIteration,
-            ValueError, subprocess.SubprocessError) as exc:
-        st.warning(f"QGIS preview unavailable ({type(exc).__name__}). Check the saved project and QGIS installation.")
-
+    st.subheader("Saved QGIS layers")
+    st.write("Cloud snapshot of the saved project. Desktop changes require a new export.")
+    layers = json.loads((ROOT / "dashboard/layout_points.json").read_text(encoding="utf8"))
+    cities_tab, layout_tab = st.tabs(["Interactive cities", "Layout"])
+    with cities_tab:
+        draw(interactive_map(layers[selection]))
+    with layout_tab:
+        st.image(str(ROOT / "outputs/maps" / f"Urban_Heat_{selection}.png"), use_container_width=True)

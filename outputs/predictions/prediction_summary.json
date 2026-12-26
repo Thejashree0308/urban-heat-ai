@@ -1,0 +1,187 @@
+{
+  "generated_utc": "2026-12-19T18:27:19+00:00",
+  "seed": 42,
+  "target": "LST (land surface temperature, not air temperature)",
+  "n_cities": 30,
+  "model_seen_cities": [
+    "Bangkok",
+    "Berlin",
+    "Buenos Aires",
+    "Cairo",
+    "Chicago",
+    "Delhi",
+    "Dhaka",
+    "Dubai",
+    "Johannesburg",
+    "Lagos",
+    "London",
+    "Los Angeles",
+    "Madrid",
+    "Mexico City",
+    "Mumbai",
+    "Nairobi",
+    "New York",
+    "Paris",
+    "Rio de Janeiro",
+    "Sao Paulo",
+    "Seoul",
+    "Shanghai",
+    "Tokyo",
+    "Toronto"
+  ],
+  "model_unseen_cities": [
+    "Istanbul",
+    "Jakarta",
+    "Manila",
+    "Moscow",
+    "Riyadh",
+    "Sydney"
+  ],
+  "primary_prediction_source": "xgboost_group.joblib trained on 24 cities; pixel predictions from GroupKFold out-of-fold folds; per-city mean of OOF predictions",
+  "oof_recomputation_check": {
+    "max_abs_pred_mean_diff_c": 3.552713678800501e-15,
+    "max_abs_lst_mean_diff_c": 1.4210854715202004e-14,
+    "max_abs_bias_diff_c": 1.0658141036401503e-14
+  },
+  "sign_convention": "bias_c = pred_mean - lst_mean (predicted minus observed). Positive means the model overestimates LST; negative means underestimation.",
+  "predicted_range_c": [
+    26.05980839337257,
+    48.05317975680033
+  ],
+  "observed_range_c": [
+    5.017885066335133,
+    52.61411940611003
+  ],
+  "bias_range_c": [
+    -12.873625743347931,
+    28.80188051958841
+  ],
+  "rmse_range_c": [
+    4.221367277619386,
+    29.605704957296687
+  ],
+  "largest_positive_bias": {
+    "City": "London",
+    "bias_c": 28.80188051958841
+  },
+  "largest_negative_bias": {
+    "City": "Tokyo",
+    "bias_c": -12.873625743347931
+  },
+  "calibration_from_phase8": {
+    "pearson_r": 0.5959468307808213,
+    "pearson_p": 0.0005109196439865637,
+    "spearman_rho": 0.6017797552836485,
+    "slope": 0.2798158387011433,
+    "intercept": 24.93016488274337,
+    "city_mean_mae": 5.481580618713393,
+    "mean_bias": -0.2545582986835691,
+    "without_london": {
+      "pearson_r": 0.7161804913545498,
+      "pearson_p": 1.2491407315341506e-05,
+      "slope": 0.4196073627907518,
+      "city_mean_mae": 4.677432346269424
+    },
+    "max_abs_bias_city": "London",
+    "max_abs_bias": 28.801880519588412
+  },
+  "pipeline_verification": {
+    "feature_order_expected": [
+      "NDVI",
+      "NDBI",
+      "MNDWI",
+      "Albedo",
+      "DEM",
+      "Pop_Density",
+      "Built_Fraction"
+    ],
+    "models": {
+      "xgboost_group": {
+        "file": "xgboost_group.joblib",
+        "exists": true,
+        "pipeline_type": "Pipeline",
+        "steps": [
+          "imputer",
+          "model"
+        ],
+        "feature_names_in": [
+          "NDVI",
+          "NDBI",
+          "MNDWI",
+          "Albedo",
+          "DEM",
+          "Pop_Density",
+          "Built_Fraction"
+        ],
+        "feature_order_matches_metadata": true,
+        "direct_citymean_vs_oof": {
+          "mean_direct_c": 35.66916275024414,
+          "min_direct_c": 12.807784080505371,
+          "max_direct_c": 46.94261932373047,
+          "mae_vs_oof_c": 5.6165861956458665,
+          "max_abs_diff_vs_oof_c": 17.695124167466517,
+          "pearson_r_vs_oof": 0.5543945388916508,
+          "pearson_r_direct_vs_observed": 0.7081030760585771
+        }
+      },
+      "xgboost_random": {
+        "file": "xgboost_random.joblib",
+        "exists": true,
+        "pipeline_type": "Pipeline",
+        "steps": [
+          "imputer",
+          "model"
+        ],
+        "feature_names_in": [
+          "NDVI",
+          "NDBI",
+          "MNDWI",
+          "Albedo",
+          "DEM",
+          "Pop_Density",
+          "Built_Fraction"
+        ],
+        "feature_order_matches_metadata": true
+      },
+      "random_forest_random": {
+        "file": "random_forest_random.joblib",
+        "exists": true,
+        "pipeline_type": "Pipeline",
+        "steps": [
+          "imputer",
+          "model"
+        ],
+        "feature_names_in": [
+          "NDVI",
+          "NDBI",
+          "MNDWI",
+          "Albedo",
+          "DEM",
+          "Pop_Density",
+          "Built_Fraction"
+        ],
+        "feature_order_matches_metadata": true
+      },
+      "linear_random": {
+        "file": "linear_random.joblib",
+        "exists": true,
+        "pipeline_type": "Pipeline",
+        "steps": [
+          "imputer",
+          "scaler",
+          "model"
+        ],
+        "feature_names_in": [
+          "NDVI",
+          "NDBI",
+          "MNDWI",
+          "Albedo",
+          "DEM",
+          "Pop_Density",
+          "Built_Fraction"
+        ],
+        "feature_order_matches_metadata": true
+      }
+    }
+  }
+}

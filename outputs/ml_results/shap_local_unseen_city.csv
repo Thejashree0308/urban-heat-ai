@@ -1,0 +1,2 @@
+case,city,observed_lst_c,predicted_lst_c,error_c,base_value_c,top_positive_feature,top_positive_shap,top_negative_feature,top_negative_shap
+Largest error in hardest held-out city (Moscow),Moscow,5.3929580000000215,36.447,31.054,35.078,NDBI,4.233,Albedo,-5.793

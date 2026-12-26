@@ -1,0 +1,60 @@
+{
+  "seed": 42,
+  "shap_per_city": 250,
+  "shap_rows": 7500,
+  "rows": 85573,
+  "cities": 30,
+  "shap_base_value_c": {
+    "random": 34.99702072143555,
+    "transfer": 35.07752990722656
+  },
+  "additivity_max_error_c": {
+    "random": 6.103515625e-05,
+    "transfer": 6.4849853515625e-05
+  },
+  "driver_agreement_count": 26,
+  "driver_agreement_pct": 86.66666666666667,
+  "driver_counts_transfer": {
+    "NDBI": 18,
+    "MNDWI": 9,
+    "DEM": 3
+  },
+  "calibration": {
+    "pearson_r": 0.5959468307808213,
+    "pearson_p": 0.0005109196439865637,
+    "spearman_rho": 0.6017797552836485,
+    "slope": 0.2798158387011433,
+    "intercept": 24.93016488274337,
+    "city_mean_mae": 5.481580618713393,
+    "mean_bias": -0.2545582986835691,
+    "without_london": {
+      "pearson_r": 0.7161804913545498,
+      "pearson_p": 1.2491407315341506e-05,
+      "slope": 0.4196073627907518,
+      "city_mean_mae": 4.677432346269424
+    },
+    "max_abs_bias_city": "London",
+    "max_abs_bias": 28.801880519588412
+  },
+  "moran": {
+    "k": 4,
+    "permutations": 999,
+    "n": 30,
+    "moran_i": 0.1819062459370272,
+    "p_sim": 0.077,
+    "median_nearest_km": 1161.5333619661008,
+    "median_kth_neighbour_km": 3039.9007849451536,
+    "without_london": {
+      "n": 29,
+      "moran_i": 0.11250222403282821,
+      "p_sim": 0.357,
+      "median_nearest_km": 1161.5333619661008
+    }
+  },
+  "ndbi_lst": {
+    "r": 0.6206793007829269,
+    "p": 0.0002527598534572371,
+    "slope": 137.4519251289028
+  },
+  "qgis_project": true
+}
