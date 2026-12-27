@@ -1,5 +1,7 @@
 # Urban Heat AI
 
+**[Live Dashboard](https://urban-heat-ai-thejashree.streamlit.app/)**
+
 How well can a model estimate land surface temperature in a city it has never seen? This project compares four models across 30 cities and connects prediction errors and SHAP explanations to interactive QGIS layers in a six-page Streamlit dashboard.
 
 ## Workflow
